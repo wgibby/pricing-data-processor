@@ -1,0 +1,252 @@
+{
+  "websites": [
+    {
+      "name": "Zwift",
+      "url": "https://www.zwift.com/pricing",
+      "countries": ["us"]
+    },
+    {
+      "name": "MasterClass",
+      "url": "https://www.masterclass.com/checkout",
+      "countries": ["us"]
+    },
+    {
+      "name": "Canva",
+      "url": "https://www.canva.com/pricing/",
+      "countries": ["us"]
+    },
+    {
+      "name": "Figma",
+      "url": "https://www.figma.com/pricing/",
+      "countries": ["us"]
+    },
+    {
+      "name": "Grammarly",
+      "url": "https://www.grammarly.com/plans",
+      "countries": ["us"]
+    },
+    {
+      "name": "Disney+",
+      "url": "https://help.disneyplus.com/article/disneyplus-price",
+      "countries": ["us"]
+    },
+    {
+      "name": "Peacock",
+      "url": "https://www.peacocktv.com/plans/all-monthly",
+      "countries": ["us"]
+    },
+    {
+      "name": "Youtube_Premium",
+      "url": "https://www.youtube.com/premium",
+      "countries": ["us"]
+    },
+    
+    {
+      "name": "Netflix",
+      "url": "https://www.netflix.com/signup/planform",
+      "countries": ["us"]
+    },
+    {
+      "name": "Hulu",
+      "url": "https://www.hulu.com/plans",
+      "countries": ["us"]
+    },
+    {
+      "name": "AmazonPrime",
+      "url": "https://www.amazon.com/amazonprime",
+      "countries": ["us"]
+    },
+    {
+      "name": "AppleTV",
+      "url": "https://tv.apple.com/",
+      "countries": ["us"]
+    },
+    {
+      "name": "HBOMax",
+      "url": "https://www.max.com/plans",
+      "countries": ["us"]
+    },
+    {
+      "name": "Paramount",
+      "url": "https://www.paramountplus.com/account/signup/pickplan/",
+      "countries": ["us"]
+    },
+    {
+      "name": "Spotify",
+      "url": "https://www.spotify.com/us/premium/",
+      "countries": ["us"]
+    },
+    {
+      "name": "AppleMusic",
+      "url": "https://www.apple.com/apple-music/",
+      "countries": ["us"]
+    },
+    {
+      "name": "Tidal",
+      "url": "https://tidal.com/pricing",
+      "countries": ["us"]
+    },
+    {
+      "name": "AmazonMusic",
+      "url": "https://www.amazon.com/music/unlimited",
+      "countries": ["us"]
+    },
+    {
+      "name": "Deezer",
+      "url": "https://www.deezer.com/us/offers",
+      "countries": ["us"]
+    },
+    {
+      "name": "Peloton",
+      "url": "https://www.onepeloton.com/membership",
+      "countries": ["us"]
+    },
+    {
+      "name": "Strava",
+      "url": "https://www.strava.com/subscription",
+      "countries": ["us"]
+    },
+    {
+      "name": "Nike_Training_Club",
+      "url": "https://www.nike.com/ntc-app",
+      "countries": ["us"]
+    },
+    {
+      "name": "MyFitnessPal",
+      "url": "https://www.myfitnesspal.com/premium",
+      "countries": ["us"]
+    },
+    {
+      "name": "TrainerRoad",
+      "url": "https://www.trainerroad.com/pricing",
+      "countries": ["us"]
+    },
+    {
+      "name": "Adobe",
+      "url": "https://www.adobe.com/creativecloud/plans.html",
+      "countries": ["us"]
+    },
+    {
+      "name": "Sketch",
+      "url": "https://www.sketch.com/pricing/",
+      "countries": ["us"]
+    },
+    {
+      "name": "InVision",
+      "url": "https://www.invisionapp.com/pricing",
+      "countries": ["us"]
+    },
+    {
+      "name": "Miro",
+      "url": "https://miro.com/pricing/",
+      "countries": ["us"]
+    },
+    {
+      "name": "Notion",
+      "url": "https://www.notion.so/pricing",
+      "countries": ["us"]
+    },
+    {
+      "name": "Asana",
+      "url": "https://asana.com/pricing",
+      "countries": ["us"]
+    },
+    {
+      "name": "Monday",
+      "url": "https://monday.com/pricing",
+      "countries": ["us"]
+    },
+    {
+      "name": "Trello",
+      "url": "https://trello.com/pricing",
+      "countries": ["us"]
+    },
+    {
+      "name": "Slack",
+      "url": "https://slack.com/pricing",
+      "countries": ["us"]
+    },
+    {
+      "name": "Evernote",
+      "url": "https://evernote.com/compare-plans",
+      "countries": ["us"]
+    },
+    {
+      "name": "Microsoft365",
+      "url": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products",
+      "countries": ["us"]
+    },
+    {
+      "name": "GoogleWorkspace",
+      "url": "https://workspace.google.com/pricing",
+      "countries": ["us"]
+    },
+    {
+      "name": "Dropbox",
+      "url": "https://www.dropbox.com/plans",
+      "countries": ["us"]
+    },
+    {
+      "name": "Coursera",
+      "url": "https://www.coursera.org/courseraplus",
+      "countries": ["us"]
+    },
+    {
+      "name": "Udemy",
+      "url": "https://www.udemy.com/personal-plan/",
+      "countries": ["us"]
+    },
+    {
+      "name": "Skillshare",
+      "url": "https://www.skillshare.com/membership",
+      "countries": ["us"]
+    },
+    {
+      "name": "LinkedIn_Learning",
+      "url": "https://www.linkedin.com/learning/subscription",
+      "countries": ["us"]
+    },
+    {
+      "name": "Duolingo",
+      "url": "https://www.duolingo.com/super",
+      "countries": ["us"]
+    },
+    {
+      "name": "Dashlane",
+      "url": "https://www.dashlane.com/plans",
+      "countries": ["us"]
+    },
+    {
+      "name": "LastPass",
+      "url": "https://www.lastpass.com/pricing",
+      "countries": ["us"]
+    },
+    {
+      "name": "1Password",
+      "url": "https://1password.com/pricing/",
+      "countries": ["us"]
+    },
+    {
+      "name": "Audible",
+      "url": "https://www.audible.com/ep/memberbenefits",
+      "countries": ["us"]
+    },
+    {
+      "name": "Headspace",
+      "url": "https://www.headspace.com/subscriptions",
+      "countries": ["us"]
+    },
+    {
+      "name": "Calm",
+      "url": "https://www.calm.com/pricing",
+      "countries": ["us"]
+    },
+    {
+      "name": "Photoshop",
+      "url": "https://www.adobe.com/products/photoshop/plans.html",
+      "countries": ["us"]
+    }
+  ],
+  "output_dir": "./screenshots",
+  "results_dir": "./results"
+}

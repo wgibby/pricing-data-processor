@@ -1,0 +1,12 @@
+# Original requirements
+playwright==1.40.0
+requests==2.31.0
+python-dotenv==1.0.0
+pillow==10.1.0
+beautifulsoup4==4.12.2
+
+# OCR support (NEW)
+pytesseract==0.3.10
+
+# MongoDB support (if not already added)
+pymongo==4.6.1
