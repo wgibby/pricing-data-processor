@@ -1,0 +1,63 @@
+{
+  "website": "spotify",
+  "country": "au",
+  "timestamp": "2023-06-23",
+  "extraction_method": "ocr_text",
+  "extraction_notes": "OCR quality is good. Prices and plan names are clearly identifiable. Some minor spelling errors but pricing information is clear.",
+  "ocr_text_length": 2979,
+  "plans": [
+    {
+      "name": "Premium Individual",
+      "price": 13.99,
+      "currency": "AUD",
+      "billing_period": "monthly",
+      "features": [
+        "Ad-free music listening",
+        "Download to listen offline",
+        "Play songs in any order",
+        "High audio quality",
+        "15 hours/month of listening time from our audiobooks subscriber catalogue",
+        "1 Premium account",
+        "Cancel anytime"
+      ]
+    },
+    {
+      "name": "Premium Student",
+      "price": 6.99,
+      "currency": "AUD",
+      "billing_period": "monthly",
+      "features": [
+        "1 verified Premium account",
+        "Discount for eligible students",
+        "Cancel anytime",
+        "15 hours/month of listening time from our audiobooks subscriber catalogue"
+      ]
+    },
+    {
+      "name": "Premium Duo",
+      "price": 19.99,
+      "currency": "AUD",
+      "billing_period": "monthly",
+      "features": [
+        "2 Premium accounts",
+        "Cancel anytime",
+        "15 hours/month of listening time from our audiobooks subscriber catalogue (plan manager only)"
+      ]
+    },
+    {
+      "name": "Premium Family",
+      "price": 23.99,
+      "currency": "AUD",
+      "billing_period": "monthly",
+      "features": [
+        "Up to 6 Premium or Kids accounts",
+        "Control content marked as explicit",
+        "Access to Spotify Kids",
+        "Cancel anytime",
+        "15 hours/month of listening time from our audiobooks subscriber catalogue (plan manager only)"
+      ]
+    }
+  ],
+  "processing_cost": "LOW_TEXT_ONLY",
+  "ocr_text_sample": "@ Spotify Premium Support = Download = |_~\u2014s Signup \u2014_\u2014Login\nListen without limits. Try 1\nmonth of Premium\nIndividual for A$O.\nOnly A$13.99/month after. Cancel anytime.\n\u2018AS0 for! month, then A$13.99 per month after. Offer only\navailable ifyou haver't tried Premium before. Terms apn,\nExperience the d..."
+}

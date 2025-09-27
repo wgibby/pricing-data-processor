@@ -1,0 +1,24 @@
+{
+  "name": "stratdesk-pricing-processor",
+  "version": "1.0.0",
+  "description": "Pricing data processing and CSV generation for Stratdesk",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test-csv": "python3 test_csv_generation.py"
+  },
+  "dependencies": {
+    "next": "^14.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "mongodb": "^6.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "eslint-config-next": "^14.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

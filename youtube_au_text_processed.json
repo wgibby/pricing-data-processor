@@ -1,0 +1,57 @@
+{
+  "website": "youtube",
+  "country": "au",
+  "timestamp": "2025-06-23",
+  "extraction_method": "ocr_text",
+  "extraction_notes": "OCR text quality is good overall. Some minor issues like 'A'SO' instead of 'A$0' and 'talfor' instead of 'trial for'. The 'Cancel anytime' text was extracted but does not cleanly map to a specific plan based on formatting.",
+  "ocr_text_length": 2890,
+  "plans": [
+    {
+      "name": "Individual",
+      "price": 16.99,
+      "currency": "AUD",
+      "billing_period": "monthly",
+      "features": [
+        "1-month trial for $0",
+        "Ad-free YouTube videos",
+        "Ad-free YouTube Kids",
+        "Ad-free YouTube Music app",
+        "Download and play offline",
+        "Background play"
+      ]
+    },
+    {
+      "name": "Family",
+      "price": 39.99,
+      "currency": "AUD",
+      "billing_period": "monthly",
+      "features": [
+        "1-month trial for $0",
+        "Add up to 5 family members (aged 13+) in your household"
+      ]
+    },
+    {
+      "name": "Student",
+      "price": 10.49,
+      "currency": "AUD",
+      "billing_period": "monthly",
+      "features": [
+        "1-month trial for $0",
+        "Eligible students only. Annual verification required."
+      ]
+    },
+    {
+      "name": "Premium Lite",
+      "price": 8.99,
+      "currency": "AUD",
+      "billing_period": "monthly",
+      "features": [
+        "1-month trial for $0",
+        "Most videos ad-free*",
+        "*Ads may appear on music content, Shorts and when you search or browse"
+      ]
+    }
+  ],
+  "processing_cost": "LOW_TEXT_ONLY",
+  "ocr_text_sample": "\u00a9BYVouTube Premium\nAll YouTube.\nNo interruptions.\nYouTube and YouTube Music ad-free, offline, and in the background\n1-month trial for $0 + Plans starting from $8.99/month + Benefits vary by plan + Cancel at any time\nTry 1 month for ASO\n= G\\oilube\u2122 Search Q u : | @ signin\nUr save money witn a tamuly ..."
+}
