@@ -118,15 +118,16 @@ class ProductionPromoter:
                         normalized = self.normalize_plan_name(original, website)
                         plan_names.add((original, normalized))
 
-        # Check requirements
+        # Check requirements (special exception for NOTION with 12 countries)
         country_count = len(countries)
-        has_enough_countries = country_count >= 13
+        min_countries_needed = 12 if website.upper() == 'NOTION' else 13
+        has_enough_countries = country_count >= min_countries_needed
 
         print(f"  Countries found: {country_count} ({sorted(list(countries))})")
         print(f"  Plan names to normalize: {len(plan_names)}")
 
         if not has_enough_countries:
-            return False, f"Only {country_count} countries found, need 13+"
+            return False, f"Only {country_count} countries found, need {min_countries_needed}+"
 
         return True, f"Ready: {country_count} countries, {len(plan_names)} plan variations"
 

@@ -21,34 +21,13 @@ if not MONGODB_URI:
     exit(1)
 
 def get_production_ready_data():
-    """Get documents that are ready for production promotion."""
+    """Get all documents from production collection."""
     client = MongoClient(MONGODB_URI)
     db = client.pricing_db
-    collection = db.pricing_data
+    collection = db.pricing_data_production  # Read from production collection
 
-    # Criteria for production readiness (based on our analysis)
-    production_ready = []
-
-    # Major services with multi-country coverage (quality 70+, 3+ countries)
-    major_services = ['YOUTUBE', 'SPOTIFY', 'AUDIBLE', 'NETFLIX', 'DISNEY PLUS', 'ZWIFT']
-
-    # High-quality single country services (quality 80+)
-    single_country_services = [
-        '1PASSWORD', 'ADOBE', 'APPLE MUSIC', 'DROPBOX', 'GOOGLE WORKSPACE',
-        'HEADSPACE', 'LASTPASS', 'MICROSOFT 365', 'PEACOCK', 'PELOTON',
-        'SKETCH', 'STRAVA', 'TIDAL', 'TRAINERROAD'
-    ]
-
-    for doc in collection.find({}):
-        website = doc.get('website', '').upper()
-        quality_score = doc.get('quality_score', 0)
-
-        # Include major services with good quality
-        if website in major_services and quality_score >= 70:
-            production_ready.append(doc)
-        # Include high-quality single country services
-        elif website in single_country_services and quality_score >= 80:
-            production_ready.append(doc)
+    # Get all production documents
+    production_ready = list(collection.find({}))
 
     return production_ready
 
@@ -57,7 +36,7 @@ def generate_preview_csv():
     production_ready = get_production_ready_data()
 
     timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-    filename = f"pricing_preview_normalized_{timestamp}.csv"
+    filename = f"pricing_production_{timestamp}.csv"
 
     print(f"🔍 GENERATING PREVIEW CSV")
     print("=" * 40)
