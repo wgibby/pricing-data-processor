@@ -40,6 +40,7 @@ results/
 results_vault/
 results_archive/
 screenshots/
+screenshots_backup/
 screenshot_vault/
 *.json
 !config.json
